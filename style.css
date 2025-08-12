@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(red,blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+button{ 
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+
+}
+button:hover {
+    cursor: pointer;
+    background: linear-gradient(orange,yellow);
+    width: 110px;
+    height: 60px;
+
+
+}
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+img{
+    width: 300px;
+    margin: 20px;
+    transition: 0.5s ease;
+}

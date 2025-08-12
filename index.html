@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Glow&Go</title>
+        <link rel="icon" href="bulbon.jpg">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <center>
+            <h1>Magic Bulb🤩💡</h1>
+        <button onclick="bulbTurnOff()">Turn Off😒</button>
+        <img src="bulboff.jpg" alt="" id="bulb">
+        <button onclick="bulbTurnOn()">Turn On😃</button>
+            <br><br><br>
+        <h2 id="quote" style="background:linear-gradient(rgba(196, 84, 84, 0.554)); font-size: 20px;">Turn On the Bulb🔛</h2>
+        </center>
+
+        <script>
+            function bulbTurnOn() {
+                document.getElementById('bulb').src = "bulbon.jpg"
+                document.getElementById("quote").textContent = "Light brings life to everything it touches✨☀️";
+            }
+            function bulbTurnOff() {
+                document.getElementById('bulb').src = "bulboff.jpg"
+                document.getElementById("quote").textContent = "Even the moon needs the night to shine🌃🌛";
+            }
+
+        </script>
+    </body>
+</html>
